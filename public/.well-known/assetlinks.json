@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "codes.newworld.sway",
+      "sha256_cert_fingerprints": [
+        "1A:30:42:8E:E3:D3:4F:14:45:7F:85:B7:21:A6:8C:45:F9:B7:A9:9B:4D:F3:6E:3A:5F:A8:32:91:90:D4:98:AF"
+      ]
+    }
+  }
+]
