@@ -45,7 +45,7 @@ export const sway = {
 	],
 	screenshot: {
 		src: "/header.jpg",
-		alt: "Sway on Android and iPhone: the sound settings, the home screen and a session with the bilateral light, on a dark night-blue background.",
+		alt: "Sway on Android and iPhone: the sound settings, the home screen with its pictures, and a session with a slowly opening mandala, on a dark night-blue background.",
 	},
 	features: [
 		{
@@ -67,6 +67,21 @@ export const sway = {
 			title: "Pull me back",
 			headline: "One tap to slow everything down.",
 			body: "Pull me back gradually slows the light, lowers the sound and eases the breath pacer, all together. It's there for when you don't want to fiddle with settings.",
+		},
+		{
+			title: "Pictures",
+			headline: "Something slow to drift into.",
+			body: "Put a picture behind the light: a fractal or a mandala that keeps slowly opening, a flower, or a soft aurora. Choose its colour, and how slowly the endless ones open. New in version 1.1.",
+		},
+		{
+			title: "Keep and share",
+			headline: "Keep the sessions that suit you.",
+			body: "Save your light, sound and picture to come back to, or share them as a link. The link holds only the session's settings and its name, and nothing plays until the other person taps Begin. New in version 1.1.",
+		},
+		{
+			title: "Gentle reminder",
+			headline: "One quiet reminder a day, if you'd like it.",
+			body: "Pick a time and Sway leaves a single silent notification. It's off unless you turn it on, and there are no streaks to keep up. New in version 1.1.",
 		},
 		{
 			title: "On your wrist",
@@ -95,6 +110,10 @@ export const sway = {
 		{
 			q: "What is flicker mode?",
 			a: "An optional mode that flashes the phone's light, for use through closed eyes, between 3 and 12 times a second. Flashing light can trigger seizures in people with photosensitive epilepsy, sometimes with no history of it. Don't use it if you or a close family member have had seizures, or if you're under 18. It is off by default, and the app asks you to confirm a safety notice before it appears. On Android it needs Android 13 or later and a phone whose light can dim.",
+		},
+		{
+			q: "Can I share a session?",
+			a: "Yes, from version 1.1. Keep your current light, sound and picture, then share them as a link. It opens in Sway on iPhone or Android, and plays over the other person's own settings, which come back when it ends. The link holds the session's settings and any name you gave it. Flicker mode is never part of a link.",
 		},
 		{
 			q: "Is Sway on Android?",
