@@ -5,7 +5,10 @@
       "namespace": "android_app",
       "package_name": "codes.newworld.sway",
       "sha256_cert_fingerprints": [
-        "1A:30:42:8E:E3:D3:4F:14:45:7F:85:B7:21:A6:8C:45:F9:B7:A9:9B:4D:F3:6E:3A:5F:A8:32:91:90:D4:98:AF"
+        "1A:30:42:8E:E3:D3:4F:14:45:7F:85:B7:21:A6:8C:45:F9:B7:A9:9B:4D:F3:6E:3A:5F:A8:32:91:90:D4:98:AF",
+        "12:8A:AA:1E:DD:EC:6A:48:65:65:57:D7:FD:D3:E8:AC:0B:28:81:91:05:53:8B:1E:EB:06:8D:87:15:B1:64:5F",
+        "97:18:BF:DA:DD:3F:31:59:D9:8D:17:DD:41:E1:85:BE:BD:88:5F:51:0D:37:59:BF:FF:BA:E8:5D:B6:D9:EF:C3",
+        "09:37:13:FF:00:AE:CB:D7:3D:83:7A:86:62:C7:F6:88:28:43:6F:DB:B5:F5:86:B7:BC:01:0C:AD:5C:97:C4:8D"
       ]
     }
   }

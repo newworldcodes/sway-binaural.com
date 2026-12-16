@@ -8,9 +8,10 @@ done in this repo, to the spec you sent. No app code has been changed.
 
 - `/.well-known/apple-app-site-association` claims `/r` and `/r/*` for
   `73Q3CC2U79.codes.newworld.sway`.
-- `/.well-known/assetlinks.json` names `codes.newworld.sway`. It holds only the
-  **upload key's** fingerprint, `1A:30:42:8E:…:D4:98:AF`, read from
-  `sway-phone-2.aab`. The Play app signing key's is still needed.
+- `/.well-known/assetlinks.json` names `codes.newworld.sway`. It holds four
+  fingerprints: the upload key's (`1A:30:…`), and from Play Console › App signing
+  the current key's (`12:8A:…`), its post-quantum partner's (`97:18:…`) and the
+  previous key's (`09:37:…`), which older phones may still see.
 - `/r` shows "Open in Sway", which links to `swaybinaural://r` plus the fragment
   exactly as it arrived, and "Get Sway", which goes to the OneLink.
 - `/r/anything` redirects to `/r` in a browser, and the fragment survives.
@@ -91,6 +92,4 @@ the app is installed, so a change can take a while to reach phones.
 
 ## Still open
 
-- The Play app signing key's fingerprint, from Play Console, App signing. Add it
-  beside the upload key in `assetlinks.json`.
 - The recipe format. Tell this repo only if the link's shape changes.
