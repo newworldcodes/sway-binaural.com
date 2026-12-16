@@ -20,7 +20,7 @@ export const RECIPE_URL = `${SITE}/r`;
 /** The app's own scheme, for the "Open in Sway" button. */
 export const APP_LINK = "swaybinaural://r";
 /** Sends each phone to its own store. */
-export const STORE_LINK = "https://sway-binaural.onelink.me/yJjq/rc9ctq07";
+export const STORE_LINK = "https://get.sway-binaural.com/yJjq/rc9ctq07";
 
 export const sway = {
 	name: "Sway",
