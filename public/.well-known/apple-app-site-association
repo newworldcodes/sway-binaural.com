@@ -3,10 +3,7 @@
     "details": [
       {
         "appIDs": ["73Q3CC2U79.codes.newworld.sway"],
-        "components": [
-          { "/": "/open", "comment": "Opens Sway" },
-          { "/": "/open/*", "comment": "Reserved for links to a place in the app" }
-        ]
+        "components": [{ "/": "/r" }, { "/": "/r/*" }]
       }
     ]
   }

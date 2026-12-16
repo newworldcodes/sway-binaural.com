@@ -6,7 +6,6 @@ import {
 	COMPANY_SITE,
 	EMAIL,
 	LEGAL_NAME,
-	OPEN_URL,
 	PRIVACY_URL,
 	SITE,
 	SUPPORT_URL,
@@ -48,7 +47,7 @@ export const metadata: Metadata = {
 	twitter: { card: "summary_large_image", title, description: sway.summary },
 	alternates: { canonical: SITE },
 	// Safari's Smart App Banner.
-	itunes: { appId: sway.appStoreId, appArgument: OPEN_URL },
+	itunes: { appId: sway.appStoreId },
 	authors: [{ name: LEGAL_NAME, url: COMPANY_SITE }],
 	creator: LEGAL_NAME,
 	publisher: LEGAL_NAME,

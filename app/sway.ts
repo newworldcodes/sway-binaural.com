@@ -15,8 +15,12 @@ export const PRIVACY_URL = `${COMPANY_SITE}/privacy#sway`;
 export const TERMS_URL = `${COMPANY_SITE}/terms`;
 export const SUPPORT_URL = `${COMPANY_SITE}/support`;
 
-/** The universal link. It opens the app, or app/open/page.tsx without it. */
-export const OPEN_URL = `${SITE}/open`;
+/** Shared recipes: a universal link, with the recipe after the #. */
+export const RECIPE_URL = `${SITE}/r`;
+/** The app's own scheme, for the "Open in Sway" button. */
+export const APP_LINK = "swaybinaural://r";
+/** Sends each phone to its own store. */
+export const STORE_LINK = "https://sway-binaural.onelink.me/yJjq/rc9ctq07";
 
 export const sway = {
 	name: "Sway",

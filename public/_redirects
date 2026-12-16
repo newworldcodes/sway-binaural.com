@@ -1,3 +1,3 @@
-# The apps claim everything under /open. Without the app, any deeper link
-# lands on the page that offers the download.
-/open/* /open 302
+# The apps claim everything under /r, but the page itself is /r. Browsers
+# carry the #recipe across a redirect without sending it to the server.
+/r/* /r 302
